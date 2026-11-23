@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Manrope", Arial, Helvetica, sans-serif;
+  color: #161616;
+  background-color: #f4f4f1;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+a {
+  color: inherit;
+}
+section {
+  position: relative;
+  margin: 4rem auto;
+}
+main {
+  width: 90%;
+  margin: 0 auto;
+}
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  background-color: rgba(244, 244, 244, 0.9);
+  border-bottom: 1px solid #e2e2e2;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+.logo:hover .logo_mark {
+  border-radius: 100%;
+  transform: rotate(45deg);
+  background-color: rgb(92, 93, 93);
+}
+.logo_mark {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: rgb(0, 0, 0);
+  border-radius: 0.25rem;
+  transition: transform 0.4s ease-out, border-radius 0.5s ease-out, background-color 0.6s ease-out;
+}
+
+.logo_text {
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+.menu {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.menu_link {
+  text-decoration: none;
+}
+.menu_link:hover {
+  text-decoration: underline;
+}
+/* секция hero */
+.hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+}
+.hero_eyebrow {
+  font-size: 600;
+  background-color: rgb(63, 63, 63);
+  color: white;
+  width: fit-content;
+  padding: 0.6rem 1rem;
+  border-radius: 4rem;
+}
+.hero_title {
+  font-weight: 800;
+  font-size: 9vw;
+  text-transform: uppercase;
+  display: flex;
+  gap: 0.4rem;
+}
+.section_lead {
+  max-width: 80%;
+  font-size: clamp(20px, 3vw, 34px);
+}
+
+.section_title {
+  font-weight: clamp(26px, 4vw, 42px);
+  font-weight: 600;
+}
+.timing {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 4rem;
+}
+.title_label {
+  width: fit-content;
+}
+.timing_row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.timing_track {
+  width: 90%;
+  padding: 0.5rem;
+  background-color: rgb(197, 197, 197);
+  border-radius: 4rem;
+  display: flex;
+  align-items: center;
+}
+.timing_ball {
+  display: inline-block;
+  width: 1.6rem;
+  height: 1.6rem;
+  background-color: black;
+  border-radius: 100%;
+}
+

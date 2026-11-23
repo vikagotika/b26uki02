@@ -198,7 +198,7 @@ blockquote::before {
   display: flex;
   flex-direction: column; 
   justify-content: center;  /* выровнять по центру */
-  align-items: center; /* выравнивание по ыертикали*/
+  align-items: center; /* выравнивание по вертикали*/
   gap: 50px;
 } 
 .about-text {
