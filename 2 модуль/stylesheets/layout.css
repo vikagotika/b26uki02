@@ -191,3 +191,80 @@ position: relative;
   transition: opacity 0.6s ease;
 }
 
+/* спрайты */
+.sprites {
+  margin-top: 4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.sprite {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  flex: 1 1 15rem;
+  background-color: white;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+.sprite_title {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+.sprite_media {
+  background-color: #010101;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: center;
+  min-height: 10rem;
+  align-items: center;
+}
+.crystal {
+  width: 14rem;
+  height: 10.5rem;
+  background-image: url('../images/crystal.jpg');
+  background-size: 100% 1200%;
+}
+.blast {
+  width: 10rem;
+  height: 10rem;
+  background-image: url('../images/blast-151.png');
+  background-size: 800% 400%;
+}
+.emoji,
+.emoji_eyes,
+.emoji_mouth {
+  background-image: url('../images/emoji-160.png');
+  background-size: 700% 100%;
+}
+.emoji {
+  width: 5rem;
+  height: 5rem;
+  position: relative;
+  transition: transform 1s ease-out;
+}
+.emoji:hover {
+  transform: rotate(360deg);
+}
+.emoji_eyes,
+.emoji_mouth {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.mario {
+  margin: 4rem 0;
+  width: 68px;
+  height: 68px;
+  background-image: url('../images/mario-walk-n-jump-68.png');
+}
+
+
+
+
+
+
+

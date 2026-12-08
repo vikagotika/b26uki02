@@ -100,3 +100,143 @@
 .marquee_row--reverse:hover {
   animation-play-state: paused;
 }
+
+/* спрайты */
+@keyframes crystal {
+  0% {
+    background-position-y: 0;
+  }
+  100% {
+    background-position-y: 109.091%;
+  }
+  /* формула для покадровой анимайции, если мы указываем в steps в animation
+  нужное кол-во кадров: 
+  100% / (кол-во кадров - 1) * кол-во кадров
+  для кристалла будет так:
+  100% / (12 - 1) * 12 = 109.091 */
+}
+.crystal {
+  animation: crystal 1.2s infinite steps(12) alternate;
+}
+
+@keyframes blast-x {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: 114.286%;
+  }
+}
+@keyframes blast-y {
+  0% {
+    background-position-y: 0;
+  }
+  100% {
+    background-position-y: 133.333%;
+  }
+}
+.blast {
+  animation:
+    blast-x 0.5s infinite steps(8),
+    blast-y 2s infinite steps(4);
+  animation-play-state: paused;
+}
+.blast:hover {
+  animation-play-state: running;
+}
+@keyframes emoji_mouth {
+  0% {
+    background-position-x: 16.6%;
+  }
+  33% {
+    background-position-x: 16.6%;
+  }
+  66% {
+    background-position-x: 33.2%;
+  }
+  100% {
+    background-position-x: 49.8%;
+  }
+  /* если посчитали кадры вручную, то в steps значение всегда steps(1) */
+  /* для расчета формула 100% / (кол-во кадров - 1) */
+}
+.emoji_mouth {
+  animation: emoji_mouth 3s infinite steps(1);
+}
+@keyframes emoji_eyes {
+  0% {
+    background-position-x: 66.4%;
+  }
+  33% {
+    background-position-x: 66.4%;
+  }
+  66% {
+    background-position-x: 83%;
+  }
+  100% {
+    background-position-x: 99.8%;
+  }
+}
+.emoji_eyes {
+  animation: emoji_eyes 3s infinite steps(1);
+}
+.emoji:nth-child(2) .emoji_eyes,
+.emoji:nth-child(2) .emoji_mouth {
+  animation-direction: reverse;
+}
+
+.mario {
+  animation:
+    mario-walk 0.5s infinite steps(1),
+    mario-move 5s infinite linear;
+}
+@keyframes mario-walk {
+  0% {
+    background-position-x: 0;
+  }
+  25% {
+    background-position-x: -68px;
+  }
+  50% {
+    background-position-x: -136px;
+  }
+  75% {
+    background-position-x: -204px;
+  }
+}
+@keyframes mario-move {
+  0% {
+    margin-left: -68px;
+  }
+  48% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-68px);
+  }
+  52% {
+    transform: translateY(0);
+  }
+  100% {
+    margin-left: 100%;
+  }
+}
+@keyframes sprite-move {
+  50% {
+    transform: translateY(0);
+    background-color: white;
+  }
+  53% {
+    transform: translateY(-30px);
+    background-color: rgb(255, 85, 85);
+  }
+  56% {
+    transform: translateY(0);
+  }
+  100% {
+    background-color: white;
+  }
+}
+.sprite:nth-child(2) {
+  animation: sprite-move 5s infinite linear;
+}
